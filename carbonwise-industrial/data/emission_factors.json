@@ -1,0 +1,42 @@
+{
+  "electricity": {
+    "unit": "kWh",
+    "factor": 0.82,
+    "description": "Grid electricity (India avg kg CO2/kWh)"
+  },
+  "natural_gas": {
+    "unit": "m3",
+    "factor": 2.68,
+    "description": "Natural gas combustion kg CO2/m3"
+  },
+  "diesel": {
+    "unit": "liters",
+    "factor": 2.68,
+    "description": "Diesel combustion kg CO2/liter"
+  },
+  "water": {
+    "unit": "kL",
+    "factor": 0.15,
+    "description": "Water treatment kg CO2/kL"
+  },
+  "waste": {
+    "unit": "tons",
+    "factor": 450.0,
+    "description": "Landfill waste kg CO2/ton"
+  },
+  "transport": {
+    "unit": "km",
+    "factor": 0.21,
+    "description": "Truck transport kg CO2/km"
+  },
+  "steam": {
+    "unit": "tons",
+    "factor": 72.0,
+    "description": "Steam generation kg CO2/ton"
+  },
+  "refrigerant": {
+    "unit": "kg",
+    "factor": 1430.0,
+    "description": "R-410A refrigerant kg CO2e/kg leaked"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "industry_benchmarks": {
+    "automotive_manufacturing": {
+      "avg_intensity_per_unit_ton": 1.45,
+      "scope_1_target_pct": 25,
+      "scope_2_target_pct": 55,
+      "scope_3_target_pct": 20
+    },
+    "heavy_machinery": {
+      "avg_intensity_per_unit_ton": 2.10,
+      "scope_1_target_pct": 35,
+      "scope_2_target_pct": 45,
+      "scope_3_target_pct": 20
+    },
+    "electronics_assembly": {
+      "avg_intensity_per_unit_ton": 0.65,
+      "scope_1_target_pct": 10,
+      "scope_2_target_pct": 70,
+      "scope_3_target_pct": 20
+    }
+  },
+  "net_zero_targets": {
+    "interim_year": 2030,
+    "interim_reduction_target_pct": 50.0,
+    "final_year": 2045,
+    "final_reduction_target_pct": 90.0
+  }
+}
