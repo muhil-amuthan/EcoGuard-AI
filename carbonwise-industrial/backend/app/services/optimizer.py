@@ -1,3 +1,4 @@
+import os
 from typing import List, Dict, Optional
 from sqlalchemy.orm import Session
 
@@ -118,8 +119,9 @@ def optimize_plan(db: Session, budget: float, target_co2: Optional[float] = None
         total_cost=result["total_cost"],
         selected_actions=[a["name"] for a in result["selected"]],
     )
-    db.add(history)
-    db.commit()
+    if os.environ.get('PUBLIC_DEMO') != '1':
+        db.add(history)
+        db.commit()
 
     return {
         "budget_inr": budget,

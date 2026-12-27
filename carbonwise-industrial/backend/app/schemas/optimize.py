@@ -3,7 +3,7 @@ from typing import List, Optional
 
 
 class OptimizeRequest(BaseModel):
-    budget_inr: float = Field(..., gt=0)
+    budget_inr: float = Field(..., gt=0, le=100000000)
     target_co2_tons: Optional[float] = None
 
 
@@ -27,7 +27,7 @@ class OptimizeResponse(BaseModel):
 
 
 class SimulateRequest(BaseModel):
-    budget_inr: float = Field(..., gt=0)
+    budget_inr: float = Field(..., gt=0, le=100000000)
 
 
 class SimulateResponse(BaseModel):

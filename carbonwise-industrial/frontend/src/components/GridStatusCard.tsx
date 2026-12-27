@@ -204,7 +204,7 @@ const GridStatusCard: React.FC = () => {
                 </span>
                 <button
                   onClick={toggleDevice}
-                  disabled={controlling}
+                  disabled={controlling || window.location.hostname.endsWith('.vercel.app')}
                   className={`relative w-12 h-6 rounded-full transition-all duration-300 outline-none focus-visible:ring-2 focus-visible:ring-emerald-500/50 ${
                     deviceOn ? 'bg-emerald-500' : 'bg-slate-700'
                   } ${controlling ? 'opacity-60 cursor-not-allowed' : 'cursor-pointer'}`}
